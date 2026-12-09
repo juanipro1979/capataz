@@ -3,6 +3,7 @@ node_modules
 out
 build
 .sites
+freebuff-sites-build
 .DS_Store
 *.log
 .env*.local
