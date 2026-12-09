@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" role="img" aria-label="Obra en construcción: pared de ladrillos a medio levantar y andamio">
+  <rect width="400" height="300" fill="#F2EFE9"/>
+  <defs>
+    <pattern id="ladrillos" width="40" height="20" patternUnits="userSpaceOnUse">
+      <path d="M0 0h40M0 20h40M20 0v20" fill="none" stroke="#1A1917" stroke-width="0.7" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <!-- piso -->
+  <path d="M0 250h400" fill="none" stroke="#1A1917" stroke-width="1.4"/>
+  <path d="M0 262h400" fill="none" stroke="#D5CEC1" stroke-width="1"/>
+
+  <!-- pared -->
+  <rect x="40" y="118" width="150" height="132" fill="url(#ladrillos)" stroke="#1A1917" stroke-width="1.4"/>
+  <rect x="60" y="138" width="38" height="18" fill="#C08A2E" opacity="0.35"/>
+  <rect x="120" y="178" width="38" height="18" fill="#C08A2E" opacity="0.2"/>
+  <!-- hiladas sin terminar -->
+  <path d="M40 118h150M40 98h96M40 78h52" fill="none" stroke="#1A1917" stroke-width="1.4"/>
+  <path d="M136 98v20M92 78v20M40 78v40" fill="none" stroke="#1A1917" stroke-width="1.4"/>
+
+  <!-- andamio -->
+  <g fill="none" stroke="#1A1917" stroke-width="1.4">
+    <path d="M214 250V62M300 250V62"/>
+    <path d="M206 96h102M206 156h102M206 216h102"/>
+    <path d="M214 96l86 60M300 96l-86 60"/>
+  </g>
+  <path d="M206 96h102M206 156h102" stroke="#C08A2E" stroke-width="2.4" fill="none"/>
+
+  <!-- balde -->
+  <g fill="none" stroke="#1A1917" stroke-width="1.4">
+    <path d="M330 214h44l-6 36h-32z"/>
+    <path d="M334 214c0-10 36-10 36 0"/>
+  </g>
+  <path d="M330 226h44" stroke="#C08A2E" stroke-width="1.6" fill="none"/>
+
+  <!-- cuchara -->
+  <g fill="none" stroke="#1A1917" stroke-width="1.3">
+    <path d="M96 268l34-26"/>
+    <path d="M130 242l14-11 8 10-14 11z"/>
+  </g>
+
+  <!-- escombros -->
+  <path d="M20 250l8-8 10 8M52 250l6-6 8 6" fill="none" stroke="#6B665C" stroke-width="1.2"/>
+</svg>

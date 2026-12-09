@@ -2,6 +2,7 @@ node_modules
 .next
 out
 build
+.sites
 .DS_Store
 *.log
 .env*.local
