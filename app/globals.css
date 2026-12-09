@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --papel: #f2efe9;
+  --superficie: #e6e0d4;
+  --carbon: #1a1917;
+  --mostaza: #c08a2e;
+  --linea: #d5cec1;
+}
+
+* {
+  border-color: var(--linea);
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--papel);
+  color: var(--carbon);
+  font-family: "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--mostaza);
+  color: var(--papel);
+}
+
+a,
+button {
+  outline-offset: 3px;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--mostaza);
+}
+
+/* Etiqueta mono en mayúsculas: rubros, fechas, secciones. */
+.etiqueta {
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 0.6875rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.regla {
+  border-top: 1px solid var(--linea);
+}
+
+.tap {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media print {
+  body {
+    background: #fff;
+  }
+}
