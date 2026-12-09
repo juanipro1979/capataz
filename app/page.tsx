@@ -121,12 +121,12 @@ export default function Home() {
                     <span className="text-[0.82rem]">Cemento · arena · durlock</span>
                   </div>
                   <div className="mt-3 flex gap-2">
-                    {["/photos/obra-1.jpg", "/photos/obra-2.jpg"].map((src) => (
+                    {["/photos/obra-1.svg", "/photos/obra-2.svg"].map((src) => (
                       /* eslint-disable-next-line @next/next/no-img-element */
                       <img
                         key={src}
                         src={src}
-                        alt="Foto de la obra"
+                        alt="Ilustración de la obra"
                         className="h-16 w-20 border border-linea object-cover"
                       />
                     ))}

@@ -7,6 +7,12 @@ export const metadata = {
   title: "Informe de obra — Capataz",
 };
 
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return [{ id: "demo" }];
+}
+
 export default function InformePage({ params }: { params: { id: string } }) {
   const report = { ...SAMPLE_REPORT, id: params.id };
 

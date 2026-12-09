@@ -11,9 +11,9 @@ export const SAMPLE_TRANSCRIPT =
 export const SAMPLE_SECONDS = 41;
 
 export const SAMPLE_PHOTOS = [
-  { src: "/photos/obra-1.jpg", caption: "Baño: cerámicos picados" },
-  { src: "/photos/obra-2.jpg", caption: "Materiales en el pasillo" },
-  { src: "/photos/obra-3.jpg", caption: "Revoque del living terminado" },
+  { src: "/photos/obra-1.svg", caption: "Obra en construcción" },
+  { src: "/photos/obra-2.svg", caption: "Plano con anotaciones" },
+  { src: "/photos/obra-3.svg", caption: "Pared recién revocada" },
 ];
 
 export const SAMPLE_REPORT: Report = extractReport(SAMPLE_TRANSCRIPT, {
